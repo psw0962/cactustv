@@ -40,8 +40,7 @@ function Hero() {
       </h1>
       <p className="hero__sub">{hero.sub}</p>
       <div className="hero__actions">
-        <a className="btn btn--primary" href={hero.cta.href}>{hero.cta.label} →</a>
-        <a className="btn btn--ghost" href={hero.ctaSecondary.href}>{hero.ctaSecondary.label}</a>
+        <a className="btn btn--primary" href={hero.ctaSecondary.href}>{hero.ctaSecondary.label} →</a>
       </div>
       <div className="hero__stats">
         {hero.stats.map((s) => (

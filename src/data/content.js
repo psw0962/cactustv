@@ -26,7 +26,6 @@ export const hero = {
   eyebrow: 'BROADCAST CONTENT STUDIO',
   titleLines: ['화면 너머까지 남는', '이야기를 제작합니다'],
   sub: '예능부터 다큐, 드라마까지. 시청자의 기억에 오래 남는 프로그램을 기획하고 만듭니다.',
-  cta: { label: '프로젝트 문의', href: '#contact' },
   ctaSecondary: { label: '작품 보기', href: '#works' },
   stats: [
     { value: '2010', label: '설립' },
