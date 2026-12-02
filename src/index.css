@@ -143,6 +143,9 @@ body::after {
 }
 
 .work__synopsis { margin-top: 14px; font-size: 15px; line-height: 1.7; color: var(--text); opacity: 0.85; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+.work__synopsis.is-open { display: block; -webkit-line-clamp: unset; overflow: visible; }
+.work__more { margin-top: 8px; padding: 0; background: none; border: 0; border-bottom: 1px solid currentColor; color: var(--accent); font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; }
+.work__more:hover { color: var(--text); }
 .work__rating { margin-top: 14px; font-size: 13px; color: var(--muted); }
 .work__rating b { color: var(--accent); font-size: 20px; margin-right: 6px; }
 

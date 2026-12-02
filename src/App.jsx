@@ -1,4 +1,4 @@
-import { useEffect } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { company, nav, hero, marquee, works, services, partners, subsidiary, channels } from './data/content'
 
 function useReveal() {
@@ -95,6 +95,34 @@ function Poster({ work }) {
   )
 }
 
+function Synopsis({ text }) {
+  const ref = useRef(null)
+  const [open, setOpen] = useState(false)
+  const [clamped, setClamped] = useState(false)
+
+  useEffect(() => {
+    const el = ref.current
+    if (!el) return
+    const check = () => {
+      if (!open) setClamped(el.scrollHeight > el.clientHeight + 1)
+    }
+    check()
+    window.addEventListener('resize', check)
+    return () => window.removeEventListener('resize', check)
+  }, [open, text])
+
+  return (
+    <>
+      <p ref={ref} className={`work__synopsis${open ? ' is-open' : ''}`}>{text}</p>
+      {(clamped || open) && (
+        <button type="button" className="work__more" aria-expanded={open} onClick={() => setOpen((v) => !v)}>
+          {open ? '접기' : '더보기'}
+        </button>
+      )}
+    </>
+  )
+}
+
 function Works() {
   return (
     <section className="works" id="works">
@@ -114,7 +142,7 @@ function Works() {
               <p className="work__channel">{w.channel}</p>
               <h3 className="work__title">〈{w.title}〉</h3>
               <p className="work__sub">{w.role}</p>
-              {w.synopsis && <p className="work__synopsis">{w.synopsis}</p>}
+              {w.synopsis && <Synopsis text={w.synopsis} />}
               {w.rating && (
                 <p className="work__rating">
                   <b>{w.rating}</b> {w.ratingNote}
