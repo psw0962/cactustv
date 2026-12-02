@@ -2,19 +2,67 @@
 <html lang="ko">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Favicon -->
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
     <meta name="theme-color" content="#0b0d0a" />
-    <meta name="description" content="2010년 설립, 방송 콘텐츠 제작사 스튜디오선인장. 공중파, 케이블, 종편 프로그램을 기획하고 제작합니다." />
+
+    <!-- SEO -->
+    <title>스튜디오선인장 | 방송 콘텐츠 제작사</title>
+    <meta name="description" content="2010년 설립한 방송 콘텐츠 제작사 스튜디오선인장. 공중파, 케이블, 종편 예능·교양 프로그램과 짠한형 신동엽 등 유튜브 콘텐츠를 기획하고 제작합니다." />
+    <meta name="keywords" content="스튜디오선인장, 스튜디오 선인장, 방송 제작사, 프로덕션, 예능 제작, 콘텐츠 제작, 유튜브 콘텐츠, 스튜디오 치카치카" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="%VITE_SITE_URL%/" />
+
+    <!-- Open Graph (카카오톡, 페이스북, 슬랙 등 공유 미리보기) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="스튜디오선인장" />
+    <meta property="og:locale" content="ko_KR" />
+    <meta property="og:title" content="스튜디오선인장 | 방송 콘텐츠 제작사" />
+    <meta property="og:description" content="2010년 설립. 공중파, 케이블, 종편과 유튜브까지 오래 기억되는 장면을 만듭니다." />
+    <meta property="og:url" content="%VITE_SITE_URL%/" />
+    <meta property="og:image" content="%VITE_SITE_URL%/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="스튜디오선인장 대표 프로그램 포스터" />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="스튜디오선인장 | 방송 콘텐츠 제작사" />
+    <meta name="twitter:description" content="2010년 설립. 공중파, 케이블, 종편과 유튜브까지 오래 기억되는 장면을 만듭니다." />
+    <meta name="twitter:image" content="%VITE_SITE_URL%/og-image.jpg" />
+
+    <!-- 구조화 데이터 -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "스튜디오선인장",
+        "alternateName": ["(주) 스튜디오선인장", "STUDIO CACTUS"],
+        "url": "%VITE_SITE_URL%/",
+        "logo": "%VITE_SITE_URL%/icon-512.png",
+        "foundingDate": "2010-02",
+        "description": "2010년 설립한 방송 콘텐츠 제작사. 공중파, 케이블, 종편 프로그램과 유튜브 콘텐츠를 제작합니다.",
+        "subOrganization": { "@type": "Organization", "name": "스튜디오 치카치카" }
+      }
+    </script>
+
     <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
     <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
-    <title>스튜디오선인장 | 방송 콘텐츠 제작사</title>
   </head>
   <body>
     <div id="root"></div>
+    <noscript>
+      <h1>스튜디오선인장</h1>
+      <p>2010년 설립한 방송 콘텐츠 제작사입니다. 공중파, 케이블, 종편 프로그램과 유튜브 콘텐츠를 기획하고 제작합니다.</p>
+    </noscript>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
