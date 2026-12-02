@@ -20,7 +20,6 @@ export const nav = [
   { label: '유튜브', href: '#channels' },
   { label: '제작 분야', href: '#services' },
   { label: '파트너', href: '#partners' },
-  { label: '문의', href: '#contact' },
 ]
 
 export const hero = {
