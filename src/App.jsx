@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
+import ContactForm from './components/ContactForm'
 import { company, nav, hero, marquee, works, services, partners, subsidiary, channels } from './data/content'
 
 function useReveal() {
@@ -24,6 +25,7 @@ function Nav() {
           <a key={n.href} href={n.href}>{n.label}</a>
         ))}
       </nav>
+      <a href="#contact" className="btn btn--primary nav__cta">문의하기</a>
     </header>
   )
 }
@@ -41,14 +43,6 @@ function Hero() {
       <p className="hero__sub">{hero.sub}</p>
       <div className="hero__actions">
         <a className="btn btn--primary" href={hero.ctaSecondary.href}>{hero.ctaSecondary.label} →</a>
-      </div>
-      <div className="hero__stats">
-        {hero.stats.map((s) => (
-          <div key={s.label}>
-            <div className="stat__value">{s.value}</div>
-            <div className="stat__label">{s.label}</div>
-          </div>
-        ))}
       </div>
     </section>
   )
@@ -143,11 +137,6 @@ function Works() {
               <h3 className="work__title">〈{w.title}〉</h3>
               <p className="work__sub">{w.role}</p>
               {w.synopsis && <Synopsis text={w.synopsis} />}
-              {w.rating && (
-                <p className="work__rating">
-                  <b>{w.rating}</b> {w.ratingNote}
-                </p>
-              )}
             </div>
           </article>
         ))}
@@ -176,8 +165,15 @@ function Channels() {
               )}
             </div>
             <div className="channel__info">
+              <span className="channel__play" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="16" height="16"><path d="M8 5.5v13l11-6.5z" fill="currentColor" /></svg>
+              </span>
               <h3>{c.title}</h3>
-              <span>{c.tag}</span>
+              {c.href && (
+                <a className="channel__link" href={c.href} target="_blank" rel="noreferrer">
+                  채널 보기 ↗
+                </a>
+              )}
             </div>
           </article>
         ))}
@@ -238,12 +234,28 @@ function Partners() {
 
 function Contact() {
   return (
-    <footer className="footer" id="contact">
+    <section className="contact" id="contact">
+      <div className="reveal">
+        <p className="eyebrow">CONTACT</p>
+        <h2 className="h2" style={{ marginTop: 16 }}>프로젝트 문의</h2>
+        <p className="contact__desc">제작, 협업, 섭외 등 궁금한 내용을 남겨 주세요.</p>
+      </div>
+      <ContactForm />
+    </section>
+  )
+}
+
+function Footer() {
+  return (
+    <footer className="footer">
       <span className="plate plate--sm"><img src={company.logo} alt={company.legalName} /></span>
       <span>© 2026 {company.legalName}</span>
-      <span>
-        {company.address} · {company.phone} · <a href={`mailto:${company.email}`}>{company.email}</a>
-      </span>
+      <address className="footer__contact">
+        <span>Address : {company.address}</span>
+        <span>
+          Email : <a href={`mailto:${company.email}`}>{company.email}</a>
+        </span>
+      </address>
     </footer>
   )
 }
@@ -264,6 +276,7 @@ export default function App() {
         <Partners />
         <Contact />
       </main>
+      <Footer />
     </>
   )
 }

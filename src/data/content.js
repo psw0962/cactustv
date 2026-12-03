@@ -10,9 +10,8 @@ export const company = {
   tagline: '오래 기억되는 장면을 만듭니다',
   intro:
     '2010년 2월에 설립한 (주) 스튜디오선인장은 긴 역사를 가진 국내 굴지의 프로덕션입니다. 우수한 인적, 물적 자원과 노하우로 창의적인 프로그램을 제작하기 위해 노력하고 있으며, 공중파뿐 아니라 케이블 TV와 종편 채널에서도 높은 시청률과 시청자 반응을 이끌어낸 프로그램들을 제작하고 있습니다.',
-  email: 'hello@example.com',
-  phone: '02-000-0000',
-  address: '서울특별시 (주소 입력)',
+  email: '3485133@naver.com',
+  address: '서울시 강서구 양천로 583 우림블루나인 a동 1101호 1102호, b동 306호',
 }
 
 export const nav = [
@@ -27,11 +26,6 @@ export const hero = {
   titleLines: ['화면 너머까지 남는', '이야기를 제작합니다'],
   sub: '예능부터 다큐, 드라마까지. 시청자의 기억에 오래 남는 프로그램을 기획하고 만듭니다.',
   ctaSecondary: { label: '작품 보기', href: '#works' },
-  stats: [
-    { value: '2010', label: '설립' },
-    { value: '16년', label: '방송 제작 경력' },
-    { value: '다양한 영역', label: '공중파 · 케이블 · 종편' },
-  ],
 }
 
 
@@ -56,8 +50,6 @@ export const works = [
     episodes: "10부작",
     genre: "스포츠 버라이어티",
     role: '제작',
-    rating: "1.2%",
-    ratingNote: '닐슨코리아 최고시청률',
     synopsis: "여러 스포츠 종목을 대표하는 '힘'의 최강자들이 모여 각 종목의 명예를 걸고 '씨름'을 통해 한판 승부를 펼치는 스포츠 버라이어티.",
     poster: "/posters/cheonha2.jpg",
   },
@@ -69,8 +61,6 @@ export const works = [
     episodes: "11부작",
     genre: "스포츠 버라이어티",
     role: '제작',
-    rating: "2.4%",
-    ratingNote: '닐슨코리아 최고시청률',
     synopsis: "각 종목을 대표하는 '힘'의 최강자들이 모여 종목의 명예를 걸고 씨름으로 승부를 펼친다. 모래판 위에서 폭풍처럼 펼쳐지는 힘 좀 써본 자들의 뜨거운 대결.",
     poster: "/posters/cheonha1.jpg",
   },
@@ -82,8 +72,6 @@ export const works = [
     episodes: "24부작",
     genre: "토크쇼",
     role: '제작',
-    rating: "0.4%",
-    ratingNote: '닐슨코리아 최고시청률',
     synopsis: "인생경험 도합 238살 찐친 MC 김영옥, 나문희, 박정수가 후배 세대를 위한 매운 입담을 펼치는 토크쇼. 인생경험 만렙, 매운맛 상담소.",
     poster: "/posters/halmae.jpg",
   },
@@ -95,8 +83,6 @@ export const works = [
     episodes: "12부작",
     genre: "연애 · 토크",
     role: '제작',
-    rating: "0.5%",
-    ratingNote: '닐슨코리아 최고시청률',
     synopsis: "타로, 명리학, 점성학, 커플매니지먼트 등 수단과 방법을 가리지 않는 연애 도사들의 연애 카운슬링. 연애 스타일과 문제를 나누고 운명의 상대도 찾아드립니다.",
     poster: "/posters/yeonae2.jpg",
   },
@@ -108,8 +94,6 @@ export const works = [
     episodes: "12부작",
     genre: "연애 · 토크",
     role: '제작',
-    rating: "0.5%",
-    ratingNote: '닐슨코리아 최고시청률',
     synopsis: "꺼져가는 사랑의 불씨, 잃어버린 연애운을 살리고 싶다면. 타로, 명리학, 점성학, 커플매니지먼트 등으로 연애 카운슬링을 펼치는 100% 고객 맞춤 서비스.",
     poster: "/posters/yeonae1.jpg",
   },
@@ -121,8 +105,6 @@ export const works = [
     episodes: "9부작",
     genre: "로드 버라이어티",
     role: '제작',
-    rating: "1.6%",
-    ratingNote: '닐슨코리아 최고시청률',
     synopsis: "행복한 님, 좌절한 님, 대한민국 수많은 인생 선생 '님'을 찾아 떠나는 전국 로드 버라이어티 프로그램.",
     poster: "/posters/somun.jpg",
   },
@@ -134,8 +116,6 @@ export const works = [
     episodes: "30부작",
     genre: "토크쇼",
     role: '제작',
-    rating: "1.1%",
-    ratingNote: '닐슨코리아 최고시청률',
     synopsis: "우리는 '밥심'으로 산다. 먹기 위해 살고, 먹기 위해 일한다. 하지만 살다 보면 밥숟가락 딱! 놓고 싶은 순간이 있다. 이런 이들을 위해 강호동 X 남창희의 기름기 쫙 뺀 순도 100% 솔직·담백 살코기 토크가 온다! '밥심' 밸런스를 제대로 맞춰줄 신개념 밥심 충전 토크쇼!",
     poster: "/posters/bapsim.jpg",
   },
@@ -147,8 +127,6 @@ export const works = [
     episodes: "156부작",
     genre: "건강 · 교양",
     role: '제작',
-    rating: "2.1%",
-    ratingNote: '닐슨코리아 최고시청률',
     synopsis: "젊고 건강한 집을 만드는 특급 노하우를 공개한다. 무병장수 힐링 하우스 프로젝트.",
     poster: "/posters/healthy-house1.jpg",
   },
@@ -160,8 +138,6 @@ export const works = [
     episodes: "202부작",
     genre: "건강 · 교양",
     role: '제작',
-    rating: "1.0%",
-    ratingNote: '닐슨코리아 최고시청률',
     synopsis: "삶에서 가장 큰 투자라고 일컬어지는 '건강'. 나의 건강에 대해 얼마나 알고 있을까. 습관이 만든 나의 건강을 되짚어보고 새로운 발견을 통해 건강 모범생이 되는 그날까지.",
     poster: "/posters/baeuja.jpg",
   },
@@ -189,11 +165,11 @@ export const subsidiary = {
   desc: '스튜디오선인장과 함께 콘텐츠를 만드는 자회사입니다.',
 }
 
-// 대표 유튜브 프로그램 (banner가 비어 있으면 텍스트 카드로 표시, tag는 임시값)
+// 대표 유튜브 프로그램 (banner가 비어 있으면 텍스트 카드로 표시)
 export const channels = [
-  { title: '짠한형 신동엽', tag: '토크', banner: '/channels/jjanhanhyung.png', href: '' },
-  { title: '취하면 사칭범 이수지', tag: '예능', banner: '/channels/chuihamyeon-sachingbeom.jpg', href: '' },
-  { title: '채널 배지현', tag: '토크', banner: '/channels/bae-jihyun.png', href: '' },
-  { title: '김가연 임요환의 게임부부', tag: '리얼리티', banner: '/channels/game-bubu.jpg', href: '' },
-  { title: '절에 간 성경', tag: '교양', banner: '/channels/jeol-seonggyeong.jpg', href: '' },
+  { title: '짠한형 신동엽', banner: '/channels/jjanhanhyung.png', href: '' },
+  { title: '취하면 사칭범 이수지', banner: '/channels/chuihamyeon-sachingbeom.jpg', href: '' },
+  { title: '채널 배지현', banner: '/channels/bae-jihyun.png', href: '' },
+  { title: '김가연 임요환의 게임부부', banner: '/channels/game-bubu.jpg', href: '' },
+  { title: '절에 간 성경', banner: '/channels/jeol-seonggyeong.jpg', href: '' },
 ]
