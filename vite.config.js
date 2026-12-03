@@ -25,5 +25,8 @@ function seoFiles(siteUrl) {
 export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, process.cwd(), 'VITE_')
   const siteUrl = (env.VITE_SITE_URL || '').replace(/\/$/, '')
-  return { plugins: [react(), seoFiles(siteUrl)] }
+  return {
+    plugins: [react(), seoFiles(siteUrl)],
+    server: { port: 5199, strictPort: true },
+  }
 })

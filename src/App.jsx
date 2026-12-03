@@ -1,5 +1,4 @@
 import { useEffect, useRef, useState } from 'react'
-import ContactForm from './components/ContactForm'
 import { company, nav, hero, marquee, works, services, partners, subsidiary, channels } from './data/content'
 
 function useReveal() {
@@ -25,7 +24,6 @@ function Nav() {
           <a key={n.href} href={n.href}>{n.label}</a>
         ))}
       </nav>
-      <a href="#contact" className="btn btn--primary nav__cta">문의하기</a>
     </header>
   )
 }
@@ -232,30 +230,38 @@ function Partners() {
   )
 }
 
-function Contact() {
-  return (
-    <section className="contact" id="contact">
-      <div className="reveal">
-        <p className="eyebrow">CONTACT</p>
-        <h2 className="h2" style={{ marginTop: 16 }}>프로젝트 문의</h2>
-        <p className="contact__desc">제작, 협업, 섭외 등 궁금한 내용을 남겨 주세요.</p>
-      </div>
-      <ContactForm />
-    </section>
-  )
-}
-
 function Footer() {
   return (
     <footer className="footer">
       <span className="plate plate--sm"><img src={company.logo} alt={company.legalName} /></span>
-      <span>© 2026 {company.legalName}</span>
-      <address className="footer__contact">
-        <span>Address : {company.address}</span>
-        <span>
-          Email : <a href={`mailto:${company.email}`}>{company.email}</a>
-        </span>
-      </address>
+      <div className="footer__info">
+        <address className="footer__contact">
+          <dl>
+            <div>
+              <dt>Address :</dt>
+              <dd>{company.address}</dd>
+            </div>
+            <div>
+              <dt>Email :</dt>
+              <dd><a href={`mailto:${company.email}`}>{company.email}</a></dd>
+            </div>
+            <div>
+              <dt>Tel :</dt>
+              <dd><a href={`tel:${company.tel}`}>{company.tel}</a></dd>
+            </div>
+          </dl>
+        </address>
+        <ul className="footer__companies">
+          {company.businessNumbers.map((b) => (
+            <li key={b.number}>
+              <strong>{b.name}</strong>
+              <span>대표 : {b.ceo}</span>
+              <span>사업자등록번호 : {b.number}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+      <p className="footer__copy">© 2026 {company.legalName}</p>
     </footer>
   )
 }
@@ -274,7 +280,6 @@ export default function App() {
         <Channels />
         <Services />
         <Partners />
-        <Contact />
       </main>
       <Footer />
     </>
