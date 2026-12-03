@@ -38,6 +38,17 @@ export const hero = {
 // role(제작/공동제작)은 임시값이므로 실제 참여 형태로 수정 필요
 export const works = [
   {
+    title: "내 X가 결혼한다",
+    channel: "디즈니+",
+    period: "2027 공개 예정",
+    year: "2027",
+    genre: "연애 리얼리티",
+    role: '제작',
+    synopsis: "새로운 출발을 위해 X를 소환하게 된 이혼 부부들의 크로스 데이팅 쇼. 한가인, 김지석, 이현이, 김원훈, 백미경 작가가 패널로 함께합니다.",
+    poster: "/posters/disney-plus.svg",
+    posterFit: 'logo', // 포스터 대신 플랫폼 로고 표시
+  },
+  {
     title: "건강한 집2",
     channel: "TV조선",
     period: "2024.01.16 ~ 방영중",

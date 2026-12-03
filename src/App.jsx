@@ -81,7 +81,7 @@ function About() {
 
 function Poster({ work }) {
   return (
-    <div className="poster">
+    <div className={`poster${work.posterFit === 'logo' ? ' poster--logo' : ''}`}>
       {work.poster ? <img src={work.poster} alt={`${work.title} 포스터`} /> : <span>POSTER</span>}
     </div>
   )

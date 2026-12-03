@@ -125,6 +125,8 @@ body::after {
 }
 .poster img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.8s var(--ease); }
 .work:hover .poster img { transform: scale(1.06); }
+.poster--logo { background: #fff; }
+.poster--logo img { object-fit: contain; padding: 14px; }
 .work__meta { font-size: 13px; color: var(--accent); letter-spacing: 0.08em; }
 .work__channel { margin-top: 10px; font-size: 15px; font-weight: 600; color: var(--text); }
 .work__title { font-size: clamp(24px, 3vw, 40px); font-weight: 700; letter-spacing: -0.03em; margin: 2px 0 6px; }
