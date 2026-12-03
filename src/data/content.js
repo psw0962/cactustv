@@ -156,7 +156,6 @@ export const services = [
   { name: '다큐멘터리 / 교양', desc: '깊이 있는 취재와 서사 설계.' },
   { name: '드라마 / 시리즈', desc: '기획 개발과 공동 제작.' },
   { name: '디지털 / 숏폼 콘텐츠', desc: 'OTT, 유튜브, SNS 맞춤 제작.' },
-  { name: '후반 작업', desc: '편집, 색보정, 사운드 믹싱.' },
 ]
 
 // 작품에 나온 방송사를 자동 추출 (중복 제거)
@@ -172,7 +171,7 @@ export const subsidiary = {
 
 // 대표 유튜브 프로그램 (banner가 비어 있으면 텍스트 카드로 표시)
 export const channels = [
-  { title: '짠한형 신동엽', banner: '/channels/jjanhanhyung.png', href: '' },
+  { title: '짠한형 신동엽 시즌1', banner: '/channels/jjanhanhyung.png', href: '' },
   { title: '취하면 사칭범 이수지', banner: '/channels/chuihamyeon-sachingbeom.jpg', href: '' },
   { title: '채널 배지현', banner: '/channels/bae-jihyun.png', href: '' },
   { title: '김가연 임요환의 게임부부', banner: '/channels/game-bubu.jpg', href: '' },
